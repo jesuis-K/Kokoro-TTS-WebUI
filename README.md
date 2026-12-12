@@ -1,4 +1,4 @@
-# 🎙️ Kokoro Local TTS 工作台（本地離線版）
+# 🎙️ Kokoro Local TTS WebUI
 
 這是一套專為Kokoro TTS本機運作打造的繁體中文網頁操作介面（Gradio WebUI），完全本地運行於 MacBook Pro（Apple Silicon）via **MLX**。
 
@@ -51,7 +51,7 @@ python kokoro_studio.py
 
 ---
 
-# 🎙️ Kokoro Local TTS Workbench (Offline Edition)
+# 🎙️ Kokoro Local TTS WebUI
 
 A Traditional Chinese Gradio WebUI built for running Kokoro TTS locally. It runs entirely on a MacBook Pro (Apple Silicon) via **MLX**.
 
