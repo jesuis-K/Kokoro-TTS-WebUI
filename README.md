@@ -1,5 +1,7 @@
 # 🎙️ Kokoro Local TTS WebUI
 
+![Interface](Kokoro-TTS.png)
+
 這是一套專為Kokoro TTS本機運作打造的繁體中文網頁操作介面（Gradio WebUI），完全本地運行於 MacBook Pro（Apple Silicon）via **MLX**。
 
 由於 Kokoro 本身不支援語音克隆，我設計了加權聲線融合概念，嘗試打造新語音，Arthur為第一個測試語音（`am_arthur` = 50% Puck + 50% Fenrir）；為了營造舒緩敘事節奏，加入語速控制與精準 `[pause: x]` 靜音插入；並為了省去手動後製，加入自動化音訊管線——自動合併分段、混入演算法合成的免版稅環境音（細雨、壁爐柴火等），並套用自動淡入淡出。
@@ -48,6 +50,11 @@ python kokoro_studio.py
 - 換行會套用「隔行停頓」滑桿設定的秒數。
 - 選擇「使用下方上傳的自訂音樂檔」後，上傳自己的輕音樂即可作為背景。
 - 生成完成後可直接在介面播放，或點擊下載箭頭儲存 WAV。
+
+Demo:
+
+https://github.com/user-attachments/assets/7e2832e1-b2e7-47b6-b3ba-2a2207e126c4
+
 
 ---
 
